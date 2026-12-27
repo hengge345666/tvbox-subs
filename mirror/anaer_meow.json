@@ -3353,7 +3353,7 @@
    "key": "730acd683fc317fa1a584e5613e727f0",
    "name": "2-非凡",
    "type": 1,
-   "searchable": 0
+   "searchable": 1
   },
   {
    "api": "https://api.ffzyapi.com/api.php/provide/vod/",
@@ -3366,7 +3366,7 @@
    "key": "7b1d09368af7a13806e1a8e1e43850e5",
    "name": "4-非凡",
    "type": 1,
-   "searchable": 0
+   "searchable": 1
   },
   {
    "api": "https://bfzyapi.com/api.php/provide/vod/",
@@ -3415,7 +3415,7 @@
    "key": "d2fee2579b5b9f122d45709ce08226fb",
    "name": "12-量子",
    "type": 1,
-   "searchable": 0
+   "searchable": 1
   },
   {
    "api": "http://ffzy5.tv/api.php/provide/vod/",
@@ -3428,28 +3428,28 @@
    "key": "fb264ae3b34e829817f35b9b59ea9c36",
    "name": "14-量子",
    "type": 1,
-   "searchable": 0
+   "searchable": 1
   },
   {
    "api": "https://lzizy8.com/api.php/provide/vod/",
    "key": "548c69066731916a1611dacb0e3b452c",
    "name": "15-量子",
    "type": 1,
-   "searchable": 0
+   "searchable": 1
   },
   {
    "api": "https://lzizy2.com/api.php/provide/vod/",
    "key": "6c22ca0c90b5e44cd830d7ca515efa9c",
    "name": "16-量子",
    "type": 1,
-   "searchable": 0
+   "searchable": 1
   },
   {
    "api": "https://lzizy5.com/api.php/provide/vod/",
    "key": "5d7bbc2b3aa0bfea3296946bf1ecda92",
    "name": "17-量子",
    "type": 1,
-   "searchable": 0
+   "searchable": 1
   },
   {
    "api": "https://cj.lziapi.com/api.php/provide/vod/",
@@ -3462,14 +3462,14 @@
    "key": "4797280cffa831567a8b737ec684ac1d",
    "name": "19-量子",
    "type": 1,
-   "searchable": 0
+   "searchable": 1
   },
   {
    "api": "https://lzizy3.com/api.php/provide/vod/",
    "key": "96eb0562e1d21f2ef02d4c5e5bbf9ea7",
    "name": "20-量子",
    "type": 1,
-   "searchable": 0
+   "searchable": 1
   },
   {
    "api": "https://lovedan.net/api.php/provide/vod/",
@@ -3520,7 +3520,7 @@
    "key": "2b95a57602ae920c848d81627e162f9e",
    "name": "28-无尽",
    "type": 1,
-   "searchable": 0
+   "searchable": 1
   },
   {
    "api": "https://subocaiji.com/api.php/provide/vod/",
@@ -3593,7 +3593,8 @@
    "api": "http://www.zitv.cc/api.php/provide/vod/",
    "key": "dcbb4b646ce9e6b0c0565925f2008037",
    "name": "40-橘猫采集",
-   "type": 1
+   "type": 1,
+   "searchable": 0
   },
   {
    "api": "https://apiyutu.com/api.php/provide/vod/",
@@ -3638,14 +3639,15 @@
    "api": "https://www.wyvod.com/api.php/provide/vod/",
    "key": "130ff3134aa51648a8a5575b98b5d268",
    "name": "49-无忧",
-   "type": 1
+   "type": 1,
+   "searchable": 0
   },
   {
    "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
    "key": "9d8b0f25e739dc88f3a9aa3ccd54b1a5",
    "name": "50-淘片",
    "type": 1,
-   "searchable": 0
+   "searchable": 1
   },
   {
    "api": "http://savviuux.hk3.345888.xyz.cdn.cloudflare.net/api.php/provide/vod/",
@@ -3660,7 +3662,7 @@
    "key": "f333ebedb73901ca466a8ebc6aeab0da",
    "name": "52-淘片",
    "type": 1,
-   "searchable": 0
+   "searchable": 1
   },
   {
    "api": "https://caiji.dbzy.tv/api.php/provide/vod/",
@@ -3680,7 +3682,7 @@
    "key": "6e31126e4b7e6db33dcde3d30e309463",
    "name": "55-最大",
    "type": 1,
-   "searchable": 0
+   "searchable": 1
   },
   {
    "api": "https://ty.tyyszy5.com/api.php/provide/vod/",
@@ -3776,7 +3778,7 @@
    "key": "16cfe5fb43282cd0609786037845f50b",
    "name": "69-无尽",
    "type": 1,
-   "searchable": 0
+   "searchable": 1
   },
   {
    "api": "https://sdzyapi.com/api.php/provide/vod/",
