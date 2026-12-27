@@ -1,10 +1,10 @@
 {
-  "versionCode": 52,
-  "versionName": "1.1.40-sub",
-  "log": "播放流畅度优化：缓冲 30s/60s→60s/120s 抗网络抖动；点播边播边缓存启用（直播不缓存，读失败自动回源）；订阅级多镜像自动 fallback（ghfast 失效时自动切 raw/gh-proxy/jsDelivr）。",
-  "apk": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.40-sub_code52/TVBox_v1.1.40-sub_code52_universal.apk",
-  "apkArm64": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.40-sub_code52/TVBox_v1.1.40-sub_code52_arm64.apk",
-  "apkUniversal": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.40-sub_code52/TVBox_v1.1.40-sub_code52_universal.apk",
-  "sha256": "a49ed7246f50f6047abcc5713e68a7bbeca68f301cf76bc9d83c40cdc5289841",
-  "sha256Arm64": "d58537d0153ef2495c976334fd9c6cbab17a820f57c7a5284bd09c9256e5d398"
+  "versionCode": 53,
+  "versionName": "1.1.41-sub",
+  "log": "修复 code52 点播边播缓存导致的串片问题（回退边播缓存）；保留：缓冲 30s/60s→60s/120s 抗网络抖动、订阅级多镜像自动 fallback（ghfast 失效时自动切 raw/gh-proxy/jsDelivr）。",
+  "apk": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.41-sub_code52.1/TVBox_v1.1.41-sub_code52.1_universal.apk",
+  "apkArm64": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.41-sub_code52.1/TVBox_v1.1.41-sub_code52.1_arm64.apk",
+  "apkUniversal": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.41-sub_code52.1/TVBox_v1.1.41-sub_code52.1_universal.apk",
+  "sha256": "a119727189a24e59d6d341ca05f978a96aa04f2140f526b035f49195a55996b8",
+  "sha256Arm64": "dcdd8e6feaded02f0d428e069cd996b91a45fa18609008b5663ddf052165f38e"
 }
