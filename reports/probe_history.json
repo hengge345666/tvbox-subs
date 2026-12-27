@@ -578,8 +578,10 @@
   "fbfa5eed414e1f6137f2496a68005ef5": {
     "name": "43-HG",
     "api": "https://hong.hgyx.vip/api.php/provide/vod/",
-    "fail_dates": [],
-    "last_verdict": "ALIVE(13)",
+    "fail_dates": [
+      "2026-12-27"
+    ],
+    "last_verdict": "DEAD(ConnectionError; ConnectionError)",
     "last_check": "2026-12-27",
     "in_dead_sites": false
   },
