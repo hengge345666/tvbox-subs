@@ -545,5 +545,112 @@
     ],
     "note": "与 58-木耳/76-麻豆 等 13 个已屏蔽站一并保持 searchable=0+quickSearch=0；上游 auto-sync 每次刷新都可能重置，需在 sync 后复核本清单",
     "backup": "anaer_meow_backup_2026-09-25-2238.json"
+  },
+  "batch_2026-12-27_p0": {
+    "date": "2026-12-27",
+    "action": "P0 源池巡检：下架3站 + soft-exclude 11站",
+    "reason": "全量52站实测(关键词庆余年)，DEAD 13站经串行复测、绕代理、手机端实机三方交叉验证确认真失效；批次1恢复的14站中5站回退；ALIVE 29 / EMPTY 1 / NONJSON 9 / DEAD 13。",
+    "source": "mirror/anaer_meow.json",
+    "count": 14,
+    "sites": [
+      {
+        "name": "28-无尽",
+        "key": "2b95a57602ae920c848d81627e162f9e",
+        "api": "https://api.wujinapi.me/api.php/provide/vod/",
+        "reason": "DEAD 连续3轮失败(本轮HTTP403/URLError + 串行复测确认)",
+        "action": "下架(dead_sites + searchable=0)"
+      },
+      {
+        "name": "55-最大",
+        "key": "6e31126e4b7e6db33dcde3d30e309463",
+        "api": "https://zuidazy.me/api.php/provide/vod/",
+        "reason": "DEAD 连续3轮失败(本轮HTTP403/URLError + 串行复测确认)",
+        "action": "下架(dead_sites + searchable=0)"
+      },
+      {
+        "name": "69-无尽",
+        "key": "16cfe5fb43282cd0609786037845f50b",
+        "api": "https://api.wujinapi.net/api.php/provide/vod/",
+        "reason": "DEAD 连续3轮失败(本轮HTTP403/URLError + 串行复测确认)",
+        "action": "下架(dead_sites + searchable=0)"
+      },
+      {
+        "name": "2-非凡",
+        "key": "730acd683fc317fa1a584e5613e727f0",
+        "api": "http://cj.ffzyapi.com//api.php/provide/vod/",
+        "reason": "DEAD 本轮首次失败(16~17s超时/URLError, 串行复测+绕代理+手机端三方确认)",
+        "action": "soft-exclude(searchable=0 + quickSearch=0)"
+      },
+      {
+        "name": "4-非凡",
+        "key": "7b1d09368af7a13806e1a8e1e43850e5",
+        "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
+        "reason": "DEAD 本轮首次失败(16~17s超时/URLError, 串行复测+绕代理+手机端三方确认)",
+        "action": "soft-exclude(searchable=0 + quickSearch=0)"
+      },
+      {
+        "name": "5-暴风",
+        "key": "740e5d81e28de3ab97eab19f0ce6cf1d",
+        "api": "https://bfzyapi.com/api.php/provide/vod/",
+        "reason": "DEAD 本轮首次失败(16~17s超时/URLError, 串行复测+绕代理+手机端三方确认)",
+        "action": "soft-exclude(searchable=0 + quickSearch=0)"
+      },
+      {
+        "name": "10-如意",
+        "key": "7e324c0872c13fd329e818c33a659046",
+        "api": "https://cj.rycjapi.com/api.php/provide/vod/",
+        "reason": "DEAD 本轮首次失败(16~17s超时/URLError, 串行复测+绕代理+手机端三方确认)",
+        "action": "soft-exclude(searchable=0 + quickSearch=0)"
+      },
+      {
+        "name": "11-暴风",
+        "key": "16952cefcaeeda11b0bae2529a576e12",
+        "api": "http://by.bfzyapi.com/api.php/provide/vod/",
+        "reason": "DEAD 本轮首次失败(16~17s超时/URLError, 串行复测+绕代理+手机端三方确认)",
+        "action": "soft-exclude(searchable=0 + quickSearch=0)"
+      },
+      {
+        "name": "13-非凡",
+        "key": "c175280641d5263f0d0d9cbfab0162c3",
+        "api": "http://ffzy5.tv/api.php/provide/vod/",
+        "reason": "DEAD 本轮首次失败(16~17s超时/URLError, 串行复测+绕代理+手机端三方确认)",
+        "action": "soft-exclude(searchable=0 + quickSearch=0)"
+      },
+      {
+        "name": "18-量子",
+        "key": "c8af26ef0238ad65540ef8c8a2a1d738",
+        "api": "https://cj.lziapi.com/api.php/provide/vod/",
+        "reason": "DEAD 本轮首次失败(16~17s超时/URLError, 串行复测+绕代理+手机端三方确认)",
+        "action": "soft-exclude(searchable=0 + quickSearch=0)"
+      },
+      {
+        "name": "29-速博",
+        "key": "a93e240b86b123b432b61db56896f703",
+        "api": "https://subocaiji.com/api.php/provide/vod/",
+        "reason": "DEAD 本轮首次失败(16~17s超时/URLError, 串行复测+绕代理+手机端三方确认)",
+        "action": "soft-exclude(searchable=0 + quickSearch=0)"
+      },
+      {
+        "name": "61-极速",
+        "key": "d76e6a4dd10a8e038439df2458b56e9d",
+        "api": "https://jszyapi.com/api.php/provide/vod/",
+        "reason": "DEAD 本轮首次失败(16~17s超时/URLError, 串行复测+绕代理+手机端三方确认)",
+        "action": "soft-exclude(searchable=0 + quickSearch=0)"
+      },
+      {
+        "name": "72-百度",
+        "key": "ef763a837d779012d8451f816f881188",
+        "api": "https://api.apibdzy.com/api.php/provide/vod/",
+        "reason": "DEAD 本轮首次失败(16~17s超时/URLError, 串行复测+绕代理+手机端三方确认)",
+        "action": "soft-exclude(searchable=0 + quickSearch=0)"
+      },
+      {
+        "name": "57-飞马",
+        "key": "b954276569fe5d54ca57cf5cd6358465",
+        "api": "http://rise.eu.org/api.php/provide/vod/",
+        "reason": "EMPTY 连续2轮(12-20/12-27)",
+        "action": "soft-exclude(searchable=0 + quickSearch=0)"
+      }
+    ]
   }
 }
