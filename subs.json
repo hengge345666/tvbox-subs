@@ -2,7 +2,7 @@
  "urls": [
   {
    "name": "喵站·纯净HTTP(主力)",
-   "url": "https://ghfast.top/https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/anaer_meow.json"
+   "url": "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/anaer_meow.json"
   },
   {
    "name": "王二小·kstore备胎(96源·jar带md5)",
@@ -14,23 +14,23 @@
   },
   {
    "name": "饭太硬·老牌精简(49源)",
-   "url": "https://ghfast.top/https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/qist_fty.json"
+   "url": "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/qist_fty.json"
   },
   {
    "name": "FongMI·0827修复版(33源·jar仅0.25MB·秒加载)",
-   "url": "https://ghfast.top/https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/fongmi0827.json"
+   "url": "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/fongmi0827.json"
   },
   {
    "name": "TVBox.org官方聚合(160源·社区维护)",
-   "url": "https://ghfast.top/https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/tvboxorg.json"
+   "url": "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/tvboxorg.json"
   },
   {
    "name": "香雅情·XYQ(48源·戏曲短剧向)",
-   "url": "https://ghfast.top/https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/xyq/XYQTVBox.json"
+   "url": "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/xyq/XYQTVBox.json"
   },
   {
    "name": "zheng197600·0820(142源·直连站抽样6/6活·需本地jar)",
-   "url": "https://ghfast.top/https://raw.githubusercontent.com/zheng197600/tvbox/main/0820.json"
+   "url": "https://raw.githubusercontent.com/zheng197600/tvbox/main/0820.json"
   },
   {
    "name": "CTTCTV·ctys(126源·直连站抽样5/6活·含注释JSONC)",
