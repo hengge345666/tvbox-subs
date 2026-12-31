@@ -1,10 +1,10 @@
 {
-  "versionCode": 56,
-  "versionName": "1.1.44-sub",
-  "log": "扩展模块本地缓存+SHA-256指纹+QuickJS字节码缓存（ExtCache）；修复重启设置页崩溃/重启落桌面；首页首屏4s兜底+sort/推荐短超时（3s/4s不重试），重启进首页从约115s降到约8s。",
-  "apk": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.44-sub_code56/TVBox_v1.1.44-sub_code56_universal.apk",
-  "apkArm64": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.44-sub_code56/TVBox_v1.1.44-sub_code56_arm64.apk",
-  "apkUniversal": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.44-sub_code56/TVBox_v1.1.44-sub_code56_universal.apk",
-  "sha256": "e01426814e0b34e077807e93da71100e085e3fc04e5f2b0b4223e934e4c0e797",
-  "sha256Arm64": "f348fdbb231d0363f1786a68f6c38187bf262e2ecbc18cda21536a8e8e71f58a"
+  "versionCode": 57,
+  "versionName": "1.1.45-sub",
+  "log": "更新检查/广告规则/死站清单的主镜像由已下线的 ghfast.top 切换为 gh-proxy.com（raw 直连兜底不变），消除每次检查的 DNS 失败等待。",
+  "apk": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.45-sub_code57/TVBox_v1.1.45-sub_code57_universal.apk",
+  "apkArm64": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.45-sub_code57/TVBox_v1.1.45-sub_code57_arm64.apk",
+  "apkUniversal": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.45-sub_code57/TVBox_v1.1.45-sub_code57_universal.apk",
+  "sha256": "af568264fe5b90567b5766ccc7f87090f6f800b2a1ca646e9daeefe5b06a9402",
+  "sha256Arm64": "b0b9a3ed8297c07bc693248bea945792d4d52d0ca8a6c57215934b7d01a11f11"
 }
