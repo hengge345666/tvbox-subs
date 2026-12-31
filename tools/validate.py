@@ -192,6 +192,20 @@ def main():
                 seen[u] = name
                 check("订阅唯一 " + name[:24], True)
 
+    print("== 7) spider 镜像哈希锁定 ==")
+    # 2026-12-31: 原计划在 ci.yml 单列一步，但 gh OAuth token 缺 workflow scope 无法写 workflow 文件；
+    # 本仓库 CI 固定执行 `python tools/validate.py`，并入此处等价且无需额外权限。
+    tools_dir = str(Path(__file__).resolve().parent)
+    if tools_dir not in sys.path:
+        sys.path.insert(0, tools_dir)
+    try:
+        import verify_spider_hashes
+        hrc = verify_spider_hashes.main()
+        check("spider 镜像 md5/sha256 锁定", hrc == 0,
+              "" if hrc == 0 else "镜像与 tools/spider_hashes.json 不一致(更新镜像须核对后同步改清单)")
+    except Exception as e:
+        check("spider 镜像 md5/sha256 锁定", False, "校验脚本异常: %s" % str(e)[:120])
+
     print()
     if errors:
         print("校验失败: %d 项" % len(errors))
