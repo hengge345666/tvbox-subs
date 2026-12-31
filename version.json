@@ -1,10 +1,10 @@
 {
-  "versionCode": 53,
-  "versionName": "1.1.41-sub",
-  "log": "修复 code52 点播边播缓存导致的串片问题（回退边播缓存）；保留：缓冲 30s/60s→60s/120s 抗网络抖动、订阅级多镜像自动 fallback（ghfast 失效时自动切 raw/gh-proxy/jsDelivr）。",
-  "apk": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.41-sub_code52.1/TVBox_v1.1.41-sub_code52.1_universal.apk",
-  "apkArm64": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.41-sub_code52.1/TVBox_v1.1.41-sub_code52.1_arm64.apk",
-  "apkUniversal": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.41-sub_code52.1/TVBox_v1.1.41-sub_code52.1_universal.apk",
-  "sha256": "a119727189a24e59d6d341ca05f978a96aa04f2140f526b035f49195a55996b8",
-  "sha256Arm64": "dcdd8e6feaded02f0d428e069cd996b91a45fa18609008b5663ddf052165f38e"
+  "versionCode": 55,
+  "versionName": "1.1.43-sub",
+  "log": "智能选源 P0 记账落地（只记分不改排序）+ jar 下载后强制比对声明 md5（防上游替换 spider / 镜像劫持）+ 发版签名门禁锁定 TVBoxMod；订阅仓备胎 spider 镜像入库 + SHA-256/md5 哈希锁定。",
+  "apk": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.43-sub_code55/TVBox_v1.1.43-sub_code55_universal.apk",
+  "apkArm64": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.43-sub_code55/TVBox_v1.1.43-sub_code55_arm64.apk",
+  "apkUniversal": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.43-sub_code55/TVBox_v1.1.43-sub_code55_universal.apk",
+  "sha256": "d60407e5a5e79ff459a7c650adfb88ace0c75087ab662b330b7efe296f792b4c",
+  "sha256Arm64": "d1c4a462464309f2c389b86a2eb590233b7477699b52fe36eecd6b8e9c69c7fa"
 }
