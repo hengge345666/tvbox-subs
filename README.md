@@ -44,6 +44,10 @@ TVBox 订阅聚合与数据源维护仓库。本仓库作为远程配置源，�
 | `tools/_to_exclude.json` | 拟排除站点草稿（与 `excluded_sites.json` 同步） | 维护记录 |
 | `tools/validate.py` | 仓库质量校验（JSON 语法 / key 唯一 / dead_sites 一致性 / mirror 零引用 / 订阅去重） | CI 与本地自检 |
 | `tools/check_urls.py` | 订阅与更新链路可达性检查（https 强制 + 外链 HEAD 探测） | CI 与本地自检 |
+| `tools/spider_hashes.json` | 第三方加固 spider/扩展的镜像哈希锁定清单（md5 / sha256 / bytes） | `tools/verify_spider_hashes.py` |
+| `tools/verify_spider_hashes.py` | 校验 mirror/newwex 镜像与清单一致、订阅指向镜像（已并入 validate.py 第 7 节，CI 自动执行） | CI 与本地自检 |
+| `tools/check_upstream_drift.py` | 备胎上游漂移监控（上游 newwex / spider 内容变化只读比对，人工复核后更新镜像） | 维护工具（手动跑） |
+| `mirror/newwex/` | 备胎 99 站镜像（newwex.json + spider.jpg + ext_bwc.txt，spider/ext 指向本仓库） | `subs.json` 备胎 |
 | `reports/` | 周期探测报告（每周自动生成，保留历史） | GitHub Actions |
 
 ## 更新流程
