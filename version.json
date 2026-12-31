@@ -1,10 +1,10 @@
 {
-  "versionCode": 55,
-  "versionName": "1.1.43-sub",
-  "log": "智能选源 P0 记账落地（只记分不改排序）+ jar 下载后强制比对声明 md5（防上游替换 spider / 镜像劫持）+ 发版签名门禁锁定 TVBoxMod；订阅仓备胎 spider 镜像入库 + SHA-256/md5 哈希锁定。",
-  "apk": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.43-sub_code55/TVBox_v1.1.43-sub_code55_universal.apk",
-  "apkArm64": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.43-sub_code55/TVBox_v1.1.43-sub_code55_arm64.apk",
-  "apkUniversal": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.43-sub_code55/TVBox_v1.1.43-sub_code55_universal.apk",
-  "sha256": "d60407e5a5e79ff459a7c650adfb88ace0c75087ab662b330b7efe296f792b4c",
-  "sha256Arm64": "d1c4a462464309f2c389b86a2eb590233b7477699b52fe36eecd6b8e9c69c7fa"
+  "versionCode": 56,
+  "versionName": "1.1.44-sub",
+  "log": "扩展模块本地缓存+SHA-256指纹+QuickJS字节码缓存（ExtCache）；修复重启设置页崩溃/重启落桌面；首页首屏4s兜底+sort/推荐短超时（3s/4s不重试），重启进首页从约115s降到约8s。",
+  "apk": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.44-sub_code56/TVBox_v1.1.44-sub_code56_universal.apk",
+  "apkArm64": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.44-sub_code56/TVBox_v1.1.44-sub_code56_arm64.apk",
+  "apkUniversal": "https://github.com/hengge345666/tvbox-subs/releases/download/v1.1.44-sub_code56/TVBox_v1.1.44-sub_code56_universal.apk",
+  "sha256": "e01426814e0b34e077807e93da71100e085e3fc04e5f2b0b4223e934e4c0e797",
+  "sha256Arm64": "f348fdbb231d0363f1786a68f6c38187bf262e2ecbc18cda21536a8e8e71f58a"
 }
