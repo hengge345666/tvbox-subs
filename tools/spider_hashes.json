@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-31",
+ "description": "第三方加固 spider / 站点扩展的镜像哈希锁定清单。设备只加载本仓库镜像，上游悄悄替换不再直接影响播放；更新镜像必须人工核对后同步修改本清单，CI 用 tools/verify_spider_hashes.py 校验一致性。",
+ "files": [
+  {
+   "path": "mirror/newwex/spider.jpg",
+   "kind": "spider-jar",
+   "originalUrl": "http://oss4liview.moji.com/thd_file/2026/12/31/6a22c7422ce04211a44f0d7e1dbc50b5.jpg",
+   "upstreamMd5": "a04d6d7aaf9256629c06116f457d8901",
+   "md5": "a04d6d7aaf9256629c06116f457d8901",
+   "sha256": "19ab6612ece484e8d8b356c6c670aecdfcd0f750ffb7a658b92fc55dddc3ded4",
+   "bytes": 1119315,
+   "fetchedAt": "2026-12-31",
+   "note": "王二小 kstore 备胎 99 站共用的 csp_* 加固 jar（伪装 .jpg，ZIP 头 504b0304）。上游 2026-12-24 -> 12-31 已换过一次 jar 与 md5，镜像后变更需人工审核。"
+  },
+  {
+   "path": "mirror/newwex/ext_bwc.txt",
+   "kind": "site-ext",
+   "originalUrl": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
+   "upstreamMd5": "",
+   "md5": "a2ef6faddc91911b12dbbec1cab7b011",
+   "sha256": "84118e277692b721659fcca895565f17bb8ead56752e116fc25660562c6ee850",
+   "bytes": 6160,
+   "fetchedAt": "2026-12-31",
+   "note": "Douban 等 2 个站点共用的 ext JSON，上游未提供 md5，镜像后以本清单 sha256 为准。"
+  }
+ ]
+}
